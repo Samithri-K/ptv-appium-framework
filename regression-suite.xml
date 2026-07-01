@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+  regression-suite.xml
+  Runs the full regression suite.
+  Run with: mvn test -Dsuite=regression-suite.xml
+-->
+<suite name="PTV Regression Suite" verbose="1" parallel="none">
+
+    <test name="Journey Planner - All Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.JourneyPlannerTest"/>
+        </classes>
+    </test>
+
+</suite>

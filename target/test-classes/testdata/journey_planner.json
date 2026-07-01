@@ -1,0 +1,64 @@
+{
+  "journeyScenarios": [
+    {
+      "scenarioName": "City Loop - Flinders to Melbourne Central",
+      "fromStop": "Flinders Street Station",
+      "toStop": "Melbourne Central Station",
+      "expectedResult": "RESULTS_SHOWN"
+    },
+    {
+      "scenarioName": "Cross-city - Southern Cross to Richmond",
+      "fromStop": "Southern Cross Station",
+      "toStop": "Richmond Station",
+      "expectedResult": "RESULTS_SHOWN"
+    },
+    {
+      "scenarioName": "Suburban - Flinders to Footscray",
+      "fromStop": "Flinders Street Station",
+      "toStop": "Footscray Station",
+      "expectedResult": "RESULTS_SHOWN"
+    },
+    {
+      "scenarioName": "Tram route - CBD to St Kilda",
+      "fromStop": "Melbourne Central Station",
+      "toStop": "St Kilda Beach",
+      "expectedResult": "RESULTS_SHOWN"
+    },
+    {
+      "scenarioName": "Bus route - Doncaster to City",
+      "fromStop": "Doncaster Shopping Town",
+      "toStop": "Melbourne CBD",
+      "expectedResult": "RESULTS_SHOWN"
+    }
+  ],
+
+  "invalidScenarios": [
+    {
+      "scenarioName": "Invalid stop name",
+      "fromStop": "XYZINVALIDSTOP123",
+      "toStop": "Melbourne Central Station",
+      "expectedError": "No results"
+    },
+    {
+      "scenarioName": "Same stop for From and To",
+      "fromStop": "Flinders Street Station",
+      "toStop": "Flinders Street Station",
+      "expectedError": "Origin and destination are the same"
+    },
+    {
+      "scenarioName": "Empty From stop",
+      "fromStop": "",
+      "toStop": "Melbourne Central Station",
+      "expectedError": "Please enter a starting location"
+    }
+  ],
+
+  "accessibilityScenarios": [
+    {
+      "scenarioName": "Accessible route - wheelchair friendly",
+      "fromStop": "Flinders Street Station",
+      "toStop": "Spencer Street",
+      "requiresAccessible": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+  smoke-suite.xml
+  Runs only the smoke tests — fast pass/fail before full regression.
+  Run with: mvn test -Dsuite=smoke-suite.xml
+-->
+<suite name="PTV Smoke Suite" verbose="1" parallel="none">
+
+    <test name="PTV Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.JourneyPlannerTest"/>
+        </classes>
+    </test>
+
+</suite>
